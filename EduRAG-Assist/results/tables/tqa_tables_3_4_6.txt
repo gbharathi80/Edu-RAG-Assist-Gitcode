@@ -1,0 +1,22 @@
+# tqa: per-configuration means (removed/warn as shares; grounding over delivered explanation sentences)
+vanilla         acc=0.532±0.048 hit=0.890 div=0.410 removed=0.013 warn=0.000 ver=0.586 nli2=0.650 judge=0.728
+full            acc=0.516±0.021 hit=0.806 div=0.520 removed=0.343 warn=0.298 ver=0.999 nli2=0.891 judge=0.843 cit_nli2=0.859 cit_judge=0.787
+full_minus_mmr  acc=0.532±0.048 hit=0.890 div=0.410 removed=0.318 warn=0.269 ver=0.999 nli2=0.892 judge=0.841 cit_nli2=0.841 cit_judge=0.780
+full_minus_ver  acc=0.516±0.021 hit=0.806 div=0.520 removed=0.013 warn=0.000 ver=0.570 nli2=0.629 judge=0.714 cit_nli2=0.853 cit_judge=0.776
+full_minus_cit  acc=0.516±0.021 hit=0.806 div=0.520 removed=0.343 warn=0.298 ver=0.999 nli2=0.891 judge=0.845
+plus_mmr        acc=0.516±0.021 hit=0.806 div=0.520 removed=0.013 warn=0.000 ver=0.570
+plus_ver        acc=0.532±0.048 hit=0.890 div=0.410 removed=0.318 warn=0.269 ver=0.999
+plus_cit        acc=0.532±0.048 hit=0.890 div=0.410 removed=0.013 warn=0.000 ver=0.586
+
+# paired comparisons (Table 6)
+full - vanilla [acc] n=500 -0.016 [-0.041, +0.008] p=0.2
+full - vanilla [nli2] n=418 +0.194 [+0.160, +0.227] p=1.4e-23
+full - vanilla [judge] n=418 +0.075 [+0.043, +0.109] p=4.5e-06
+full - full_minus_ver [nli2] n=418 +0.180 [+0.155, +0.206] p=1.2e-30
+full - full_minus_ver [judge] n=418 +0.082 [+0.062, +0.102] p=3.1e-14
+full - full_minus_ver [removed] n=500 +0.330 [+0.297, +0.362] p=9.6e-45
+full - full_minus_mmr [hit] n=500 -0.084 [-0.116, -0.054] p=1.5e-07
+full - full_minus_mmr [div] n=500 +0.109 [+0.102, +0.117] p=1.1e-76
+
+# evaluator agreement on 12169 claims
+verifier-RoBERTa 0.848 kappa=0.65 | verifier-judge 0.729 kappa=0.40 | RoBERTa-judge 0.750 kappa=0.44

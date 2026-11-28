@@ -1,0 +1,10 @@
+default  | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.542±0.006 hit=0.835 div=0.521 removed=34.0%
+lam0.3   | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.528±0.033 hit=0.700 div=0.638 removed=37.5%
+lam0.5   | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.523±0.008 hit=0.730 div=0.615 removed=34.7%
+lam0.9   | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.533±0.008 hit=0.920 div=0.435 removed=32.2%
+tau0.3   | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.542±0.006 hit=0.835 div=0.521 removed=31.3%
+tau0.7   | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.542±0.006 hit=0.835 div=0.521 removed=37.7%
+k3       | vanilla: acc=0.547±0.040 hit=0.820 div=0.356 removed=1.2% | full: acc=0.528±0.026 hit=0.755 div=0.514 removed=37.0%
+k10      | vanilla: acc=0.540±0.000 hit=0.965 div=0.475 removed=5.2% | full: acc=0.525±0.023 hit=0.925 div=0.541 removed=36.0%
+pool10   | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.540±0.005 hit=0.870 div=0.488 removed=34.3%
+pool40   | vanilla: acc=0.535±0.039 hit=0.905 div=0.411 removed=1.5% | full: acc=0.548±0.012 hit=0.835 div=0.536 removed=34.8%

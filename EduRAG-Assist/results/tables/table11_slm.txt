@@ -1,0 +1,52 @@
+                                     n     f1  claims   zero  removed    sup
+ds       model            config                                            
+hotpotqa deepseek-r1_1_5b full     600  0.083   2.793  0.030    0.848  0.962
+                          vanilla  600  0.093   2.918  0.040    0.453  0.247
+         llama3_2_3b      full     600  0.316   2.452  0.000    0.422  0.997
+                          vanilla  600  0.362   2.398  0.000    0.053  0.487
+         phi3_mini        full     600  0.246   2.182  0.000    0.622  0.985
+                          vanilla  600  0.288   2.225  0.000    0.060  0.367
+         qwen2_5_3b       full     600  0.171   1.960  0.000    0.665  1.000
+                          vanilla  600  0.173   1.905  0.000    0.258  0.434
+squad2   deepseek-r1_1_5b full     600  0.129   2.257  0.020    0.742  0.974
+                          vanilla  600  0.130   2.142  0.022    0.420  0.322
+         llama3_2_3b      full     600  0.585   2.618  0.000    0.238  0.995
+                          vanilla  600  0.596   2.592  0.000    0.022  0.600
+         phi3_mini        full     600  0.391   2.355  0.000    0.555  1.000
+                          vanilla  600  0.387   2.345  0.000    0.007  0.398
+         qwen2_5_3b       full     600  0.278   3.848  0.000    0.660  1.000
+                          vanilla  600  0.271   2.902  0.000    0.277  0.518
+triviaqa deepseek-r1_1_5b full     284  0.158   2.099  0.049    0.827  0.949
+                          vanilla  284  0.173   2.239  0.060    0.507  0.345
+         llama3_2_3b      full     600  0.645   2.435  0.000    0.332  0.990
+                          vanilla  600  0.631   2.410  0.000    0.047  0.568
+         phi3_mini        full     600  0.502   2.242  0.000    0.542  1.000
+                          vanilla  600  0.485   2.320  0.000    0.040  0.412
+         qwen2_5_3b       full     600  0.230   1.718  0.000    0.655  0.993
+                          vanilla  600  0.235   1.728  0.000    0.288  0.496
+
+EduRAG-Assist minus Vanilla RAG (per-question means; Wilcoxon)
+  hotpotqa  deepseek-r1_1_5b   f1  -0.010 p=0.43
+  hotpotqa  deepseek-r1_1_5b   sup +0.694 p=2.4e-11
+  hotpotqa  llama3_2_3b        f1  -0.045 p=0.042
+  hotpotqa  llama3_2_3b        sup +0.463 p=1.6e-22
+  hotpotqa  phi3_mini          f1  -0.042 p=0.013
+  hotpotqa  phi3_mini          sup +0.523 p=6.4e-19
+  hotpotqa  qwen2_5_3b         f1  -0.003 p=0.44
+  hotpotqa  qwen2_5_3b         sup +0.465 p=3.2e-13
+  squad2    deepseek-r1_1_5b   f1  -0.001 p=0.38
+  squad2    deepseek-r1_1_5b   sup +0.636 p=1.7e-15
+  squad2    llama3_2_3b        f1  -0.011 p=0.48
+  squad2    llama3_2_3b        sup +0.359 p=3.7e-25
+  squad2    phi3_mini          f1  +0.004 p=0.96
+  squad2    phi3_mini          sup +0.509 p=4.8e-21
+  squad2    qwen2_5_3b         f1  +0.006 p=0.28
+  squad2    qwen2_5_3b         sup +0.335 p=4e-10
+  triviaqa  deepseek-r1_1_5b   f1  -0.012 p=0.11
+  triviaqa  deepseek-r1_1_5b   sup +0.603 p=8.8e-06
+  triviaqa  llama3_2_3b        f1  +0.014 p=0.57
+  triviaqa  llama3_2_3b        sup +0.382 p=1.2e-22
+  triviaqa  phi3_mini          f1  +0.016 p=0.54
+  triviaqa  phi3_mini          sup +0.515 p=7.3e-22
+  triviaqa  qwen2_5_3b         f1  -0.005 p=0.48
+  triviaqa  qwen2_5_3b         sup +0.327 p=1.3e-09
